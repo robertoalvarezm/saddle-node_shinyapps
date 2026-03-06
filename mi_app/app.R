@@ -620,3 +620,5 @@ server <- function(input, output, session) {
 
 # =============================================================================
 shinyApp(ui = ui, server = server)
+
+#shinylive::export("mi_app", "docs")
